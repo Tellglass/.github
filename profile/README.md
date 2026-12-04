@@ -51,7 +51,6 @@ Forward suspicious emails and texts through:
 - Web portal at [tellglass.org](https://tellglass.org)
 - Email forwarding to submit@tellglass.org
 - API for bulk submissions
-- Mobile app (coming soon)
 
 ### What We Collect
 - **Emails**: Phishing, spear-phishing, business email compromise (BEC)
@@ -139,19 +138,12 @@ We're actively seeking partnerships with:
 - Global protection network
 
 ## Contact
-
-- **Research Inquiries**: research@tellglass.org
-- **Partnerships**: partners@tellglass.org
-- **Media**: press@tellglass.org
 - **General**: info@tellglass.org
-- **Commercial licensing**: licensing@tellglass.org
 
 ## License
 
 The Tellglass dataset is released under [ODC-BY-NC](https://opendatacommons.org/licenses/by-nc/1-0/) (Open Data Commons Attribution-NonCommercial). Attribution is required, and commercial use needs a separate agreement. Code for the site and API is under CC BY-NC-SA 4.0.
 
 ---
-
-*A tell is the small sign that gives a lie away. Glass is what you look through. Tellglass is a public pane for phishing, smishing, and scam messages — the lesson kept after the personal details are removed.*
 
 **Together, we can make digital deception obsolete.**
