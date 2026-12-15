@@ -8,7 +8,7 @@ Tellglass collects phishing emails and scam messages that people send in. Person
 
 - Site: [tellglass.org](https://tellglass.org)
 - Submit: [tellglass.org/submit](https://tellglass.org/submit) or forward to `submit@tellglass.org`
-- Submissions are unpaid. Researchers can claim a locked username and opt in to the leaderboard. Donations support hosting.
+- Submissions are unpaid. Contributors claim a locked username and appear on the leaderboard by default. Donations support hosting.
 
 ## License
 
